@@ -204,3 +204,9 @@ Possible future improvements include:
 2. Princeton Algorithms, algs4 library and documentation: https://algs4.cs.princeton.edu/code/
 3. Data Structures — Individual Term Project, academic year 2026/2027.
 4. Oracle Java Documentation: https://docs.oracle.com/en/java/javase/17/
+   
+
+## GitHub Repository
+
+https://github.com/altiinnn666/SocialNetworkAnalyzer
+
