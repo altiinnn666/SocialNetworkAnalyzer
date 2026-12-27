@@ -49,3 +49,8 @@ Each non-comment line contains two comma-separated user names representing one u
 
 ## Important
 The source code is a starter implementation for individual study. Read it, run all tests, collect your own screenshots and benchmark measurements, and be ready to explain every method during the individual presentation. Do not report benchmark values you have not personally reproduced.
+
+
+## GitHub Repository
+
+https://github.com/altiinnn666/SocialNetworkAnalyzer
