@@ -1,0 +1,6 @@
+Benchmark protocol:
+1. Generate networks at V=30, 100, 300, and 1000 with average degree around 4-6.
+2. Use the same graph, source, and target for BFS and DFS.
+3. Run 20 warm-up trials, then 100 timed trials per algorithm.
+4. Report the average in milliseconds and machine/JDK details.
+5. Do not compare a single run or claim that one algorithm is always faster; both are O(V+E).
