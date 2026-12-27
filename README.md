@@ -12,7 +12,7 @@
 
 ## Data structures and algorithms
 - Princeton `Graph`: undirected friendship graph.
-- Princeton `HashST`: maps lower-case user names to vertex indices.
+- Princeton `SeparateChainingHashST`: maps lower-case user names to vertex indices.
 - Princeton `CC`: identifies connected components.
 - Student implementation: BFS and DFS path search in `Network.java`.
 - Comparison: BFS vs DFS on identical start/target pairs.
@@ -38,9 +38,10 @@ If Maven does not recognize the main class plugin, run `socialnetwork.Main` from
 ## Run tests
 The test runner is dependency-free apart from the project classes:
 ```bash
+
+
 mvn test-compile
-java -cp target/classes:target/test-classes:$HOME/.m2/repository/edu/princeton/cs/algs4/1.0.4/algs4-1.0.4.jar socialnetwork.NetworkTests
-```
+java -cp "target/classes;target/test-classes;lib/algs4.jar" socialnetwork.NetworkTests
 On Windows, replace `:` in the classpath with `;`.
 
 ## Dataset format
